@@ -1,6 +1,6 @@
 # AudioStreamPlaybackMIDI
 
-**Inherits:** `AudioStreamPlaybackResampled`
+**Inherits:** `AudioStreamPlaybackMIDIBase`
 
 Playback instance for an [AudioStreamMIDI](./AudioStreamMIDI).
 
@@ -12,6 +12,14 @@ You don't create this directly; it's returned by **AudioStreamPlayer.get_stream_
 ## Tutorials
 
 - [ADLMIDI GDExtension](https://github.com/not-magic/libadlmidi-gdextension)
+
+## Properties
+
+| Type | Name | Default | Description |
+|------|------|---------|-------------|
+| `int` | <a name="member-loop_count"></a>loop_count | `-1` | Number of loops, or `-1` for infinite. |
+| `bool` | <a name="member-loop_enabled"></a>loop_enabled | `true` | Whether the song loops. |
+| `int` | <a name="member-song_number"></a>song_number | `-1` | Song index within the file, or `-1` for the default. |
 
 ## Methods
 

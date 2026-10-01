@@ -1,6 +1,6 @@
 # AudioStreamPlaybackMIDISequencer
 
-**Inherits:** `AudioStreamPlaybackResampled`
+**Inherits:** `AudioStreamPlaybackMIDIBase`
 
 Plays live, scheduled MIDI messages through an OPL3 synthesizer.
 
